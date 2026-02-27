@@ -1,0 +1,322 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.section{
+    background-color: #ff5200;
+ 
+}
+
+/* NAVBAR */
+.navbar {
+  height: 92px;
+  background-color: #ff5200;
+  padding: 0 120px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left img {
+  width: 150px; 
+  display: block;
+  padding-top: 20px;
+
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* RIGHT */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-right a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* GET APP BUTTON */
+.app-btn {
+  background: transparent;
+  color: white;
+  border: 1.5px solid white;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.arrow {
+  margin-left: 6px;
+}
+
+/* SIGN IN BUTTON */
+.signin-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+/* section1 */
+.hero {
+  min-height: 81vh;
+  background: #ff5200;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 30px;
+}
+
+.main{
+    margin-bottom: 25px;
+
+    
+}
+.hero h1 {
+  color: white;
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.search {
+  display: flex;
+  gap: 16px;               
+}
+
+.location-box,
+.search-box {
+  background: white;
+  border-radius: 14px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.location-box {
+  width: 320px;
+}
+
+.location-box select {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  margin: 0 10px;
+  background: transparent;
+  flex: 1;
+}
+
+.search-box {
+  width: 500px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  flex: 1;
+}
+
+.location-box i,
+.search-box i {
+  color: #666;
+  font-size: 14px;
+}
+
+/* SECTIONTWO */
+.body{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  height: 300px;
+  width: 100%;
+  padding-bottom: 10px;
+  background-color: #ff5200;
+  font-size: 20px;
+}
+
+/* sectionthree */
+
+.section2 {
+  padding: 40px 80px;
+  background: #fff;
+}
+
+.block {
+  width: 100%;
+}
+
+
+.head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+#head {
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+
+.arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.arrow {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none; 
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.block1 {
+  display: grid;
+
+  grid-template-rows: repeat(2, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: 140px;
+  gap: 40px 30px;
+  overflow-x: hidden;
+  padding-bottom: 10px;
+  padding: 10px;
+}
+
+/* Images */
+.block1 img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+
+.block1:hover {
+  overflow-x: auto;
+}
+
+.block1 {
+  scrollbar-width: none;
+}
+
+/* SECTION */
+
+
+.block2 {
+  display: grid;
+
+  grid-template-rows: repeat(2, auto);
+  display: flex;
+  grid-auto-columns: 140px;
+  gap: 40px 30px;
+  overflow-x: hidden;
+  padding-bottom: 10px;
+  padding: 10px;
+}
+
+/* Images */
+.block2 img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+
+.block2:hover {
+  overflow-x: auto;
+}
+
+.block2 {
+  scrollbar-width: none;
+}
+
+/* banner */
+
+.banner1 img{
+  height: 300px;
+  width: 100%;
+   display: flex;
+  justify-content: center;
+}
+
+.four{
+  height: 500px;
+  width: 100%;
+}
+
+/* box */
+
+
+.cities-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.cities-section h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.city-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: #3d3d3d;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.city-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.show-more {
+  color: #fc8019;
+  font-weight: 600;
+}
